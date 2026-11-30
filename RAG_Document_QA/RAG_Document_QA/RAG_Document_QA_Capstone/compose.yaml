@@ -6,11 +6,16 @@ services:
     environment:
       GROQ_API_KEY: ${GROQ_API_KEY:-}
       GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
+      RAG_ADMIN_EMAIL: ${RAG_ADMIN_EMAIL:-}
+      RAG_ADMIN_PASSWORD: ${RAG_ADMIN_PASSWORD:-}
+      RAG_TENANT_ID: ${RAG_TENANT_ID:-default}
     volumes:
       - rag_documents:/app/docs
       - rag_vectors:/app/chroma_db
+      - rag_app_data:/app/data
     restart: unless-stopped
 
 volumes:
   rag_documents:
   rag_vectors:
+  rag_app_data:

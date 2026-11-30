@@ -8,5 +8,6 @@ htmlcov/
 .env
 docs/
 chroma_db/
+data/
 *.db
 .streamlit/secrets.toml
