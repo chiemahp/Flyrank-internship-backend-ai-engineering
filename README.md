@@ -190,5 +190,3 @@ before processing confidential or regulated data.
 ## Project Demo-Video: [https://drive.google.com/file/d/17XAxQkVzD6MC6JndTVFfAAJh-GYzi70H/view?usp=sharing](https://drive.google.com/file/d/1h88PeMD5xKb5UhBYMApqKWrG9Iryx2mk/view?usp=sharing)
 =======
 
->>>>>>> 1f35bdc (Updated RAG application with new SQL dataset)
-Project Demo-Video: https://drive.google.com/file/d/17XAxQkVzD6MC6JndTVFfAAJh-GYzi70H/view?usp=sharing
